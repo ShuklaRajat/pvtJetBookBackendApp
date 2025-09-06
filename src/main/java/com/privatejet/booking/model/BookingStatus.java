@@ -1,0 +1,8 @@
+package com.privatejet.booking.model;
+
+public enum BookingStatus {
+    PENDING,
+    CONFIRMED,
+    CANCELLED,
+    COMPLETED
+}
